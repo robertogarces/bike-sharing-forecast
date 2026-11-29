@@ -1113,3 +1113,4 @@ timestamp,n_features,n_drifted,drift_share,drift_detected,threshold,drifted_pred
 2026-11-28T01:52:13.248434,3,3,1.0,True,0.5,True,True,True
 2026-11-28T10:08:33.055547,3,3,1.0,True,0.5,True,True,True
 2026-11-28T18:48:03.460559,3,3,1.0,True,0.5,True,True,True
+2026-11-29T00:27:26.642743,3,3,1.0,True,0.5,True,True,True
